@@ -11,7 +11,7 @@ Calcular precio base usando Bs 10/hora.///
 Mostrar subtotal en pantalla.
 Redondear monto a 2 decimales.///
 Detectar si la estadía incluye tramo nocturno (22:00–06:00).//
-Calcular tarifa de tramo nocturno (Bs 6/hora).
+Calcular tarifa de tramo nocturno (Bs 6/hora).///
 Calcular tarifa de tramo diurno (Bs 10/hora).///
 Dividir y mostrar subtotales diurno/nocturno.
 Manejar cruce de medianoche en el cálculo.
