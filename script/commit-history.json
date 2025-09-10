@@ -190,12 +190,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "c2a5ae2077bfb0db14760dfe24670c09abf3055e",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-10T18:12:15.000Z",
       "message": "feat: Se aniadio la funcionalidad para saber si esta en horario nocturno o no.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/c2a5ae2077bfb0db14760dfe24670c09abf3055e"
     },
     "stats": {
       "total": 17,
@@ -205,6 +205,25 @@
     },
     "coverage": 86.67,
     "test_count": 8,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-10T18:13:40.000Z",
+      "message": "test: Se probo mas a detalle el horarionoctuno.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 15,
+      "additions": 14,
+      "deletions": 1,
+      "date": "2025-09-10"
+    },
+    "coverage": 86.67,
+    "test_count": 11,
     "failed_tests": 0,
     "conclusion": "success"
   }

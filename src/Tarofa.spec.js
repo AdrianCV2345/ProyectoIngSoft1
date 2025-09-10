@@ -37,7 +37,20 @@ describe("Tarifa", () => {
     expect(tarifa.esHorarioNocturno(new Date("2025-09-10T21:59"))).toBe(false);
   });
 
-  test("22:00 es nocturno (límite inferior incluido)", () => {
+  it("22:00 es nocturno (límite inferior incluido)", () => {
     expect(tarifa.esHorarioNocturno(new Date("2025-09-10T22:00"))).toBe(true);
   });
+
+  it("05:59 es nocturno (límite superior - 1 min)", () => {
+    expect(tarifa.esHorarioNocturno(new Date("2025-09-11T05:59"))).toBe(true);
+  });
+
+  it("06:00 NO es nocturno (límite superior excluido)", () => {
+    expect(tarifa.esHorarioNocturno(new Date("2025-09-11T06:00"))).toBe(false);
+  });
+
+  it("14:30 no es nocturno (pleno día)", () => {
+    expect(tarifa.esHorarioNocturno(new Date("2025-09-11T14:30"))).toBe(false);
+  });
+
   });
