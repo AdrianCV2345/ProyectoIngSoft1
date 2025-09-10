@@ -17,7 +17,7 @@ class Tarifa {
 
   calcularTarifaBase(horas) {
     const tarifaPorHora = 10;
-    return horas * tarifaPorHora;
+    return Math.round(horas * tarifaPorHora * 100) / 100;
   }
 }
 export default Tarifa;

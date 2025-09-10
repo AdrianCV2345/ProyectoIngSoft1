@@ -27,6 +27,11 @@ describe("Tarifa", () => {
   });
 
   it("Deberia calcular el precio con la tarifa base sin importar la hora", () => {
-    expect(tarifa.calcularTarifaBase(5)).toBe(50);
+    expect(tarifa.calcularTarifaBase(5)).toBeCloseTo(50.00);
   });
+
+  it("Deberia calcular el precio con la tarifa base sin importar la hora", () => {
+    expect(tarifa.calcularTarifaBase(5)).toBeCloseTo(50.00);
+  });
+  
   });

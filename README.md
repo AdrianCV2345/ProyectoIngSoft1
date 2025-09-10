@@ -7,7 +7,7 @@ Calcular duración total en minutos y luego convertirlo a horas///.
 Validar que la hora de salida sea igual o posterior a la hora de entrada.///
 Validar que la fecha de salida sea igual o posterior a la hora de entrada.///
 Convertir duración en horas cobrables redondeando hacia arriba.///
-Calcular precio base usando Bs 10/hora.
+Calcular precio base usando Bs 10/hora.///
 Mostrar subtotal en pantalla.
 Redondear monto a 2 decimales.//
 Detectar si la estadía incluye tramo nocturno (22:00–06:00).//
