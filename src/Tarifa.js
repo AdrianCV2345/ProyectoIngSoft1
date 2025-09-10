@@ -4,6 +4,7 @@ class Tarifa {
     const [horaS, minutoS] = horaSalida.split(":").map(Number);
     const inicio = new Date(fechaIngreso.replace(" ", "T"));
     const fin = new Date(fechaSalida.replace(" ", "T"));
+    
     if (isNaN(inicio) || isNaN(fin)) {
       throw new Error("Formato inválido. Usa 'YYYY-MM-DD HH:mm'");
     } 
@@ -19,5 +20,11 @@ class Tarifa {
     const tarifaPorHora = 10;
     return Math.round(horas * tarifaPorHora * 100) / 100;
   }
+
+  esHorarioNocturno(fecha) {
+    const h = fecha.getHours();
+    return (h >= 22 || h < 6); 
+  }
+
 }
 export default Tarifa;

@@ -33,5 +33,11 @@ describe("Tarifa", () => {
   it("Deberia calcular el precio con la tarifa base sin importar la hora", () => {
     expect(tarifa.calcularTarifaBase(5)).toBeCloseTo(50.00);
   });
-  
+    test("21:59 no es nocturno", () => {
+    expect(tarifa.esHorarioNocturno(new Date("2025-09-10T21:59"))).toBe(false);
+  });
+
+  test("22:00 es nocturno (límite inferior incluido)", () => {
+    expect(tarifa.esHorarioNocturno(new Date("2025-09-10T22:00"))).toBe(true);
+  });
   });
