@@ -133,12 +133,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "335b9b21fad77c9a4d907986d5a63c7ad1f54615",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-10T17:47:21.000Z",
       "message": "refactori:Se unio las dos funciones de fecha y hora. feat:  Se aniadio la funcion de fecha. test: Se cambio los test al nuevo formato.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/335b9b21fad77c9a4d907986d5a63c7ad1f54615"
     },
     "stats": {
       "total": 58,
@@ -148,6 +148,25 @@
     },
     "coverage": 81.82,
     "test_count": 4,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-10T17:51:29.000Z",
+      "message": "feat: Se aniadio la funcionalidad de calcular el precio base.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 18,
+      "additions": 12,
+      "deletions": 6,
+      "date": "2025-09-10"
+    },
+    "coverage": 84.62,
+    "test_count": 5,
     "failed_tests": 0,
     "conclusion": "success"
   }

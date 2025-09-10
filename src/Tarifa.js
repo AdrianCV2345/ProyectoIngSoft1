@@ -14,6 +14,10 @@ class Tarifa {
     let minutos = diffMs / (1000 * 60);
     return Math.ceil(minutos / 60);
   }
-  
+
+  calcularTarifaBase(horas) {
+    const tarifaPorHora = 10;
+    return horas * tarifaPorHora;
+  }
 }
 export default Tarifa;

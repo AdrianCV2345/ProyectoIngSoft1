@@ -9,22 +9,24 @@ describe("Tarifa", () => {
     ).toBe(2);
   });
 
-  test("Debería calcular 1 hora cuando la diferencia es exacta", () => {
+  it("Debería calcular 1 hora cuando la diferencia es exacta", () => {
     expect(
       tarifa.calcularHoras("21:30", "22:30", "2025-09-10 21:30", "2025-09-10 22:30")
     ).toBe(1);
   });
 
-  test("Debería calcular redondeando hacia arriba cuando hay minutos", () => {
+  it("Debería calcular redondeando hacia arriba cuando hay minutos", () => {
     expect(
       tarifa.calcularHoras("21:30", "22:45", "2025-09-10 21:30", "2025-09-10 22:45")
     ).toBe(2);
   });
-  test("Debería calcular 720 horas en un mes exacto", () => {
+  it("Debería calcular 720 horas en un mes exacto", () => {
     expect(
       tarifa.calcularHoras("21:30", "21:30", "2025-09-10 21:30", "2025-10-10 21:30")
     ).toBe(720);
   });
 
-
-});
+  it("Deberia calcular el precio con la tarifa base sin importar la hora", () => {
+    expect(tarifa.calcularTarifaBase(5)).toBe(50);
+  });
+  });
