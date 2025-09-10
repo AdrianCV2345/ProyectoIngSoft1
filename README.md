@@ -1,12 +1,12 @@
 ### PASOS DE TDD PARA LA TARIFA DEL PARQUEO
-Ingresar hora de entrada.
-Ingresar hora de salida.
-Ingresar fecha de entrada.
-Ingresar fecha de salida.
-Calcular duración total en minutos.
-Validar que la hora de salida sea igual o posterior a la hora de entrada.
-Validar que la fecha de salida sea igual o posterior a la hora de entrada.
-Convertir duración en horas cobrables redondeando hacia arriba.
+Ingresar hora de entrada.///
+Ingresar hora de salida.///
+Ingresar fecha de entrada.///
+Ingresar fecha de salida.///
+Calcular duración total en minutos y luego convertirlo a horas///.
+Validar que la hora de salida sea igual o posterior a la hora de entrada.///
+Validar que la fecha de salida sea igual o posterior a la hora de entrada.///
+Convertir duración en horas cobrables redondeando hacia arriba.///
 Calcular precio base usando Bs 10/hora.
 Mostrar subtotal en pantalla.
 Redondear monto a 2 decimales.//

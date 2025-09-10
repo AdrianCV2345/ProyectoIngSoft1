@@ -1,13 +1,19 @@
 class Tarifa {
-  calcularHoras(horaIngreso, horaSalida) {
+  calcularHoras(horaIngreso, horaSalida , fechaIngreso, fechaSalida) {
     const [horaI, minutoI] = horaIngreso.split(":").map(Number);
     const [horaS, minutoS] = horaSalida.split(":").map(Number);
-
-    let minutos = (horaS - horaI) * 60 + (minutoS - minutoI);
-    if (minutos <= 0) minutos += 24 * 60;
-
+    const inicio = new Date(fechaIngreso.replace(" ", "T"));
+    const fin = new Date(fechaSalida.replace(" ", "T"));
+    if (isNaN(inicio) || isNaN(fin)) {
+      throw new Error("Formato inválido. Usa 'YYYY-MM-DD HH:mm'");
+    } 
+    let diffMs = fin - inicio;
+    if (diffMs < 0) {
+      throw new Error("La fecha de salida no puede ser antes que la de ingreso");
+    }
+    let minutos = diffMs / (1000 * 60);
     return Math.ceil(minutos / 60);
   }
-
+  
 }
 export default Tarifa;

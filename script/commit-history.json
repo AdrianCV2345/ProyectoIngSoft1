@@ -114,12 +114,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "17c6f1cb3d04839670129f321ccb4e5c8bb642e6",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-10T16:08:50.000Z",
       "message": "feat: Se creo los archivos correspondientes y se aniadio la funcionalidad de contar las horas",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/17c6f1cb3d04839670129f321ccb4e5c8bb642e6"
     },
     "stats": {
       "total": 184,
@@ -129,6 +129,25 @@
     },
     "coverage": 83.33,
     "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-10T17:47:21.000Z",
+      "message": "refactori:Se unio las dos funciones de fecha y hora. feat:  Se aniadio la funcion de fecha. test: Se cambio los test al nuevo formato.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 58,
+      "additions": 42,
+      "deletions": 16,
+      "date": "2025-09-10"
+    },
+    "coverage": 81.82,
+    "test_count": 4,
     "failed_tests": 0,
     "conclusion": "success"
   }
