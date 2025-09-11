@@ -18,7 +18,10 @@ class Tarifa {
     }
     const horasDiurnas = Math.ceil(minutosDiurnos / 60);
     const horasNocturnas = Math.ceil(minutosNocturnos / 60);
-    const precio = this.calcularTarifaBaseDiurna(horasDiurnas) + this.calcularTarifaNocturna(horasNocturnas);
+    let precio = this.calcularTarifaBaseDiurna(horasDiurnas) + this.calcularTarifaNocturna(horasNocturnas);
+    if(precio > 50){
+      precio = 50;
+    }
     return parseFloat(precio.toFixed(2));  
   }
 

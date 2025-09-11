@@ -285,12 +285,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "01ec6db9d5f7bbb265c11c925099f4b48c5dcf07",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T01:40:42.000Z",
       "message": "test: Se probo la funcionalidad de calcular precio entre dias",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/01ec6db9d5f7bbb265c11c925099f4b48c5dcf07"
     },
     "stats": {
       "total": 21,
@@ -300,6 +300,25 @@
     },
     "coverage": 95.65,
     "test_count": 16,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T02:07:39.000Z",
+      "message": "feat: Se aniadio el tope maximo de 50.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 18,
+      "additions": 13,
+      "deletions": 5,
+      "date": "2025-09-11"
+    },
+    "coverage": 96,
+    "test_count": 17,
     "failed_tests": 0,
     "conclusion": "success"
   }

@@ -79,8 +79,7 @@ describe('Tarifa', () => {
     const fechaSalida = '2025-09-01T23:30:00'; 
 
     const precio = tarifa.calcularHoras(fechaIngreso, fechaSalida);
-
-    expect(precio).toBe(52);  
+    expect(precio).toBe(50); ///Resultado 52 pero con el limite lo volvi a 50   
   });
 
   test('Debería calcular el precio correctamente cuando la hora de salida es al día siguiente', () => {
@@ -111,5 +110,11 @@ describe('Tarifa', () => {
     const fechaSalida = '2025-09-11 02:00';
     const total = tarifa.calcularHoras(fechaIngreso, fechaSalida);
     expect(total).toBe(24);  
+  });
+  it('Debe aplicar el tope máximo de Bs 50 cuando las horas diurnas y nocturnas exceden el límite', () => {
+    const fechaIngreso = '2025-09-10 08:00';
+    const fechaSalida = '2025-09-11 18:00';  
+    const total = tarifa.calcularHoras(fechaIngreso, fechaSalida);
+    expect(total).toBe(50);  
   });
 });

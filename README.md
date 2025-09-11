@@ -14,8 +14,8 @@ Detectar si la estadía incluye tramo nocturno (22:00–06:00).//
 Calcular tarifa de tramo nocturno (Bs 6/hora).///
 Calcular tarifa de tramo diurno (Bs 10/hora).///
 Dividir y mostrar subtotales diurno/nocturno.///
-Calcular subtotal por cada día calendario de la estadía.
-Aplicar tope máximo diario de Bs 50.00.
+Calcular subtotal por cada día calendario de la estadía.///
+Aplicar tope máximo diario de Bs 50.00.///
 Mostrar desglose de cada día antes del tope.
 Mostrar desglose de cada día después del tope.
 Sumar subtotales diarios para total global.
