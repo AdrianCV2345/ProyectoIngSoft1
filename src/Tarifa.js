@@ -1,5 +1,5 @@
 class Tarifa {
-  calcularHoras(fechaIngreso, fechaSalida) {
+   calcularHoras(fechaIngreso, fechaSalida) {
     const inicio = new Date(fechaIngreso);
     const fin = new Date(fechaSalida);
     if (inicio.getTime() === fin.getTime()) {
@@ -7,32 +7,39 @@ class Tarifa {
     }
     if (fin <= inicio) {
       fin.setDate(fin.getDate() + 1); 
-    } 
-    let minutosDiurnos = 0;
-    let minutosNocturnos = 0;
-    let precio = 0;
-    for (let t = new Date(inicio); t < fin; t.setMinutes(t.getMinutes() + 1)) {
-      if (this.esHorarioNocturno(t)) {
-        minutosNocturnos++;
-      } else {
-        minutosDiurnos++;
+    }
+    let precioTotal = 0;
+    let currentDayStart = new Date(inicio);
+
+    while (currentDayStart < fin) {
+      let currentDayEnd = new Date(currentDayStart);
+      currentDayEnd.setHours(23, 59, 59, 999);  
+      if (currentDayEnd > fin) {
+        currentDayEnd = fin;
       }
+      let minutosDiurnos = 0;
+      let minutosNocturnos = 0;
+
+      for (let t = new Date(currentDayStart); t < currentDayEnd; t.setMinutes(t.getMinutes() + 1)) {
+        if (this.esHorarioNocturno(t)) {
+          minutosNocturnos++;
+        } else {
+          minutosDiurnos++;
+        }
+      }
+      const horasDiurnas = Math.ceil(minutosDiurnos / 60);
+      const horasNocturnas = Math.ceil(minutosNocturnos / 60);
+      let precioDia = this.calcularTarifaBaseDiurna(horasDiurnas) + this.calcularTarifaNocturna(horasNocturnas);
+      if (precioDia > 50) {
+        precioDia = 50;
+      }
+      precioTotal += precioDia;
+      currentDayStart.setDate(currentDayStart.getDate() + 1);
+      currentDayStart.setHours(0, 0, 0, 0);  
     }
-    const horasDiurnas = Math.ceil(minutosDiurnos / 60);
-    const horasNocturnas = Math.ceil(minutosNocturnos / 60);
-    precio = this.calcularTarifaBaseDiurna(horasDiurnas) + this.calcularTarifaNocturna(horasNocturnas);
-    if (precio > 50 && inicio.getDate() !== fin.getDate()) {
-      precio = 50;  
-    }
-        if (precio >= 50) {
-      let diasAdicionales = Math.floor((fin - inicio) / (1000 * 60 * 60 * 24)); 
-      precio = 50 + (diasAdicionales * 50); 
-    }
-    if (precio === 0) {
-      return "Fecha y hora invalida";
-    }
-    return parseFloat(precio.toFixed(2));  
+    return parseFloat(precioTotal.toFixed(2));
   }
+
 
   calcularTarifaBaseDiurna(horas) {
     const tarifaPorHora = 10;  

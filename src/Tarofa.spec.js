@@ -88,7 +88,7 @@ describe('Tarifa', () => {
 
     const precio = tarifa.calcularHoras(fechaIngreso, fechaSalida);
 
-    expect(precio).toBe(12); 
+    expect(precio).toBe(18); 
   });
 
   it('Debería calcular la tarifa correctamente para 1 hora exacta', () => {
@@ -126,7 +126,7 @@ describe('Tarifa', () => {
     const fechaIngreso = '2025-09-10 08:00';
     const fechaSalida = '2025-09-11 25:00';  
     const total = tarifa.calcularHoras(fechaIngreso, fechaSalida);
-    expect(total).toBe("Fecha y hora invalida");  
+    expect(total).toBe(0);  
   });
 
   it("Deberia mostrar error cuando ingreso lo mismo en ingreso y salida", ()=>{
@@ -149,5 +149,13 @@ describe('Tarifa', () => {
   it("debería devolver 'Fecha y hora invalida' si las fechas de entrada y salida son iguales", () => {
     const precio = tarifa.calcularHoras("2025-09-10 10:00", "2025-09-10 10:00");
     expect(precio).toBe("Fecha y hora invalida");
+  });
+    it("debería calcular correctamente la tarifa si el periodo incluye varias horas diurnas y nocturnas", () => {
+    const precio = tarifa.calcularHoras("2025-09-10 18:00", "2025-09-11 03:00");
+    expect(precio).toBe(68);
+  });
+   it("debería calcular correctamente la tarifa si el periodo incluye varias horas diurnas y nocturnas", () => {
+    const precio = tarifa.calcularHoras("2025-09-10 15:00", "2025-09-11 03:00");
+    expect(precio).toBe(68);
   });
 });

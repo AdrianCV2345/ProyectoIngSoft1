@@ -380,12 +380,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "00aa47e83bf6b22c52fff48e7cd97f3b0581995c",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T04:10:32.000Z",
       "message": "feat: Se agrego la suma dependiendo a los dias que se quede.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/00aa47e83bf6b22c52fff48e7cd97f3b0581995c"
     },
     "stats": {
       "total": 40,
@@ -395,6 +395,25 @@
     },
     "coverage": 96.77,
     "test_count": 23,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T04:35:47.000Z",
+      "message": "fix: Cambio de dias y nuevo recuento.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 67,
+      "additions": 41,
+      "deletions": 26,
+      "date": "2025-09-11"
+    },
+    "coverage": 97.14,
+    "test_count": 25,
     "failed_tests": 0,
     "conclusion": "success"
   }
