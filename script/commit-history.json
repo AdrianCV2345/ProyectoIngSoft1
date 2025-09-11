@@ -494,17 +494,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "9b0b90e6390243cb528b574f0741bfd0bdcf1b9c",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T05:29:16.000Z",
       "message": "feat: Mostrar en pantalla el desglose del dia.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/9b0b90e6390243cb528b574f0741bfd0bdcf1b9c"
     },
     "stats": {
       "total": 18,
       "additions": 17,
       "deletions": 1,
+      "date": "2025-09-11"
+    },
+    "coverage": 97.56,
+    "test_count": 25,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T06:58:04.000Z",
+      "message": "feat: Se completo el mostrar en el presenter",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 35,
+      "additions": 18,
+      "deletions": 17,
       "date": "2025-09-11"
     },
     "coverage": 97.56,

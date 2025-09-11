@@ -5,31 +5,32 @@ const salida = document.querySelector("#fecha-salida");
 const form = document.querySelector("#TarifaForm");
 const div = document.querySelector("#resultado-div");
 const ticketBtn = document.querySelector("#TicketPerdido-button");
-const desgloseDiv = document.querySelector("#desglose-div");
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   const fechaIngreso = ingreso.value.replace("T", " ");
   const fechaSalida = salida.value.replace("T", " ");
+  const dateIngreso = new Date(fechaIngreso);
+  const dateSalida = new Date(fechaSalida);
+  if (dateIngreso >= dateSalida) {
+    div.innerHTML = `<p>Error: La fecha y hora de ingreso debe ser anterior a la de salida.</p>`;
+    return;
+  }
   const tarifa = new Tarifa();
   try {
     const resultado = tarifa.calcularHoras(fechaIngreso, fechaSalida);
-    div.innerHTML = `<p>Tarifa Total: $${Number(resultado.precioTotal).toFixed(2)}</p>`;
-
-    let desgloseHTML = "<h2>Desglose por Día:</h2><ul>";
-    resultado.desglosePorDia.forEach(dia => {
-      desgloseHTML += `
-        <li>
-          <strong>Fecha:</strong> ${dia.fecha}<br>
-          <strong>Horas Diurnas:</strong> ${dia.horasDiurnas} horas<br>
-          <strong>Horas Nocturnas:</strong> ${dia.horasNocturnas} horas<br>
-          <strong>Precio Antes de Tope:</strong> $${dia.precioAntesDeTope}<br>
-          <strong>Precio con Tope:</strong> $${dia.precioConTope}<br><br>
-        </li>
-      `;
+    if (typeof resultado.total === "string") {
+      div.innerHTML = `<p>Error: ${resultado.total}</p>`;
+      return;
+    }
+    let detalleHtml = "<ul>";
+    resultado.detalle.forEach((d) => {
+      detalleHtml += `<li>Día ${d.dia}: $${d.precio.toFixed(2)}${
+        d.tope ? " (tope aplicado)" : ""
+      }</li>`;
     });
-    desgloseHTML += "</ul>";
-    desgloseDiv.innerHTML = desgloseHTML;
+    detalleHtml += "</ul>";
+    div.innerHTML = `${detalleHtml}<p>Total: $${resultado.total.toFixed(2)}</p>`;
   } catch (e) {
     div.innerHTML = `<p>Error: ${e.message}</p>`;
   }
@@ -37,5 +38,5 @@ form.addEventListener("submit", (event) => {
 
 ticketBtn.addEventListener("click", () => {
   const tarifa = new Tarifa();
-  div.innerHTML = `<p>Tarifa por ticket perdido: $${tarifa.ticketPerdido().toFixed(2)}</p>`;
+  div.innerHTML = `<p>Tarifa por ticket perdido: $${tarifa.ticketPerdido()}</p>`;
 });
