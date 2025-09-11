@@ -19,11 +19,11 @@ Aplicar tope máximo diario de Bs 50.00.///
 Mostrar desglose de cada día antes del tope.
 Mostrar desglose de cada día después del tope.
 Sumar subtotales diarios para total global.
-Validar formato de entrada de horas (ejemplo: “25:00” inválido).
-Permitir caso especial entrada = salida (duración 0, total Bs 0.00).
-Indicar si el ticket fue perdido (entrada del usuario).
-Si ticket perdido, aplicar monto fijo de Bs 80.00.
-Ignorar cálculo normal en caso de ticket perdido.
+Validar formato de entrada de horas (ejemplo: “25:00” inválido).///
+Permitir caso especial entrada = salida (duración 0, total Bs 0.00).///
+Indicar si el ticket fue perdido (entrada del usuario).///
+Si ticket perdido, aplicar monto fijo de Bs 80.00.///
+Ignorar cálculo normal en caso de ticket perdido.///
 Mostrar mensaje claro de error cuando hay entradas inválidas.
 Mostrar desglose final con: subtotal base, descuentos/topes, total.
 Botón “Calcular” para ejecutar el cálculo.

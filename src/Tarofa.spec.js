@@ -115,7 +115,7 @@ describe('Tarifa', () => {
     const fechaIngreso = '2025-09-10 08:00';
     const fechaSalida = '2025-09-11 18:00';  
     const total = tarifa.calcularHoras(fechaIngreso, fechaSalida);
-    expect(total).toBe(50);  
+    expect(total).toBe(100);///resultado 50 pero con la nueva funcionalidad 100  
   });
 
   it("Deberia mostrar ticket perdido",()=>{
@@ -136,4 +136,18 @@ describe('Tarifa', () => {
     expect(total).toBe("Fecha y hora invalida"); 
   });
    
+  it("debería calcular correctamente la tarifa para más de un día, sumando el precio adicional", () => {
+    const precio = tarifa.calcularHoras("2025-09-10 10:00", "2025-09-12 10:00");
+    expect(precio).toBe(150); 
+  });
+
+  it("debería calcular correctamente la tarifa si el periodo incluye varias horas diurnas y nocturnas", () => {
+    const precio = tarifa.calcularHoras("2025-09-10 08:00", "2025-09-11 08:00");
+    expect(precio).toBe(100);
+  });
+
+  it("debería devolver 'Fecha y hora invalida' si las fechas de entrada y salida son iguales", () => {
+    const precio = tarifa.calcularHoras("2025-09-10 10:00", "2025-09-10 10:00");
+    expect(precio).toBe("Fecha y hora invalida");
+  });
 });

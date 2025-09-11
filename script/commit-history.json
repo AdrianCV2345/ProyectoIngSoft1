@@ -361,12 +361,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "fddf69fae1b19723b5abe91e6d37cbf05fce4ffa",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T02:42:42.000Z",
       "message": "feat: Verificacion de fechas y horas iguales.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/fddf69fae1b19723b5abe91e6d37cbf05fce4ffa"
     },
     "stats": {
       "total": 23,
@@ -376,6 +376,25 @@
     },
     "coverage": 96.3,
     "test_count": 20,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T04:10:32.000Z",
+      "message": "feat: Se agrego la suma dependiendo a los dias que se quede.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 40,
+      "additions": 29,
+      "deletions": 11,
+      "date": "2025-09-11"
+    },
+    "coverage": 96.77,
+    "test_count": 23,
     "failed_tests": 0,
     "conclusion": "success"
   }
