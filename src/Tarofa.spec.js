@@ -129,4 +129,11 @@ describe('Tarifa', () => {
     expect(total).toBe("Fecha y hora invalida");  
   });
 
+  it("Deberia mostrar error cuando ingreso lo mismo en ingreso y salida", ()=>{
+   const fechaIngreso = '2025-09-10 08:00';
+    const fechaSalida = '2025-09-10 08:00';  
+    const total = tarifa.calcularHoras(fechaIngreso, fechaSalida);
+    expect(total).toBe("Fecha y hora invalida"); 
+  });
+   
 });

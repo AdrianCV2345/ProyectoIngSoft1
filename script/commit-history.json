@@ -342,12 +342,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "da24a4deb402f49fe19449b4ad6f4ada89be0d1c",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T02:31:55.000Z",
       "message": "feat: Se aniadio la verificacion si la hora se pasa de 24 horas",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/da24a4deb402f49fe19449b4ad6f4ada89be0d1c"
     },
     "stats": {
       "total": 14,
@@ -357,6 +357,25 @@
     },
     "coverage": 96.15,
     "test_count": 19,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T02:42:42.000Z",
+      "message": "feat: Verificacion de fechas y horas iguales.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 23,
+      "additions": 15,
+      "deletions": 8,
+      "date": "2025-09-11"
+    },
+    "coverage": 96.3,
+    "test_count": 20,
     "failed_tests": 0,
     "conclusion": "success"
   }
