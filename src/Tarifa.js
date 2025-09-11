@@ -2,6 +2,7 @@ class Tarifa {
   calcularHoras(fechaIngreso, fechaSalida) {
     const inicio = new Date(fechaIngreso);
     const fin = new Date(fechaSalida);
+    
     if (fin <= inicio) {
       fin.setDate(fin.getDate() + 1); 
     }
@@ -21,6 +22,9 @@ class Tarifa {
     let precio = this.calcularTarifaBaseDiurna(horasDiurnas) + this.calcularTarifaNocturna(horasNocturnas);
     if(precio > 50){
       precio = 50;
+    }
+    if(precio === 0 ){
+      return "Fecha y hora invalida";
     }
     return parseFloat(precio.toFixed(2));  
   }

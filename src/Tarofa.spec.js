@@ -120,5 +120,13 @@ describe('Tarifa', () => {
 
   it("Deberia mostrar ticket perdido",()=>{
   expect(tarifa.ticketPerdido()).toBe(80);
-  })
+  });
+
+  it("deberia mostrar error cuando ponemos una hora mal", ()=>{
+    const fechaIngreso = '2025-09-10 08:00';
+    const fechaSalida = '2025-09-11 25:00';  
+    const total = tarifa.calcularHoras(fechaIngreso, fechaSalida);
+    expect(total).toBe("Fecha y hora invalida");  
+  });
+
 });
