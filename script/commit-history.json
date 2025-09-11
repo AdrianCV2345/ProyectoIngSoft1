@@ -437,17 +437,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "b4414aa898db6df2be44677f4c10090fa90573f2",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T04:49:09.000Z",
       "message": "feat: Mostrar el resultado en pantalla.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/b4414aa898db6df2be44677f4c10090fa90573f2"
     },
     "stats": {
       "total": 24,
       "additions": 14,
       "deletions": 10,
+      "date": "2025-09-11"
+    },
+    "coverage": 97.14,
+    "test_count": 25,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T04:54:43.000Z",
+      "message": "feat: Ticket perdido se mostro en pantalla.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 8,
+      "additions": 8,
+      "deletions": 0,
       "date": "2025-09-11"
     },
     "coverage": 97.14,
