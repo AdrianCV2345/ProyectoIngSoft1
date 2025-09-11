@@ -26,8 +26,7 @@ class Tarifa {
   }
 
   calcularTarifaBaseDiurna(horas) {
-    const tarifaPorHora = 10;
-    return Math.round(horas * tarifaPorHora * 100) / 100;
+    return Math.round(horas * 10 * 100) / 100;
   }
 
   esHorarioNocturno(fecha) {
@@ -36,9 +35,13 @@ class Tarifa {
   }
 
   calcularTarifaNocturna(horas) {
-    const tarifaPorHoraNocturna = 6;
-    return Math.round(horas * tarifaPorHoraNocturna * 100) / 100;
+    return Math.round(horas * 6 * 100) / 100;
   }
+  
+  ticketPerdido(){
+    return 80;
+  }
+
 }
 
 export default Tarifa;

@@ -117,4 +117,8 @@ describe('Tarifa', () => {
     const total = tarifa.calcularHoras(fechaIngreso, fechaSalida);
     expect(total).toBe(50);  
   });
+
+  it("Deberia mostrar ticket perdido",()=>{
+  expect(tarifa.ticketPerdido()).toBe(80);
+  })
 });
