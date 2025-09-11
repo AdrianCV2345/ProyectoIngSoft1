@@ -475,17 +475,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "042200fc997bae284dbe3d9865a44348e51123b7",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T05:28:00.000Z",
       "message": "refactori: Se estructuro de mejor manera calcular horas.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/042200fc997bae284dbe3d9865a44348e51123b7"
     },
     "stats": {
       "total": 53,
       "additions": 33,
       "deletions": 20,
+      "date": "2025-09-11"
+    },
+    "coverage": 97.56,
+    "test_count": 25,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T05:29:16.000Z",
+      "message": "feat: Mostrar en pantalla el desglose del dia.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 18,
+      "additions": 17,
+      "deletions": 1,
       "date": "2025-09-11"
     },
     "coverage": 97.56,
