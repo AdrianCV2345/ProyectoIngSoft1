@@ -151,8 +151,8 @@ describe('Tarifa', () => {
     expect(precio).toBe("Fecha y hora invalida");
   });
     it("debería calcular correctamente la tarifa si el periodo incluye varias horas diurnas y nocturnas", () => {
-    const precio = tarifa.calcularHoras("2025-09-10 18:00", "2025-09-11 03:00");
-    expect(precio).toBe(68);
+    const precio = tarifa.calcularHoras("2025-09-10 21:30", "2025-09-11 03:00");
+    expect(precio).toBe(40);
   });
    it("debería calcular correctamente la tarifa si el periodo incluye varias horas diurnas y nocturnas", () => {
     const precio = tarifa.calcularHoras("2025-09-10 15:00", "2025-09-11 03:00");

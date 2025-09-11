@@ -418,17 +418,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "95e2d5daf77be57690dd22a575f3fcd45d16d443",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T04:43:20.000Z",
       "message": "feat: Ingresar fecha y hora de ingreso y salida.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/95e2d5daf77be57690dd22a575f3fcd45d16d443"
     },
     "stats": {
       "total": 20,
       "additions": 11,
       "deletions": 9,
+      "date": "2025-09-11"
+    },
+    "coverage": 97.14,
+    "test_count": 25,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T04:49:09.000Z",
+      "message": "feat: Mostrar el resultado en pantalla.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 24,
+      "additions": 14,
+      "deletions": 10,
       "date": "2025-09-11"
     },
     "coverage": 97.14,

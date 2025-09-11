@@ -1,15 +1,19 @@
 import Tarifa from "./Tarifa.js";
 
-const first = document.querySelector("#primer-numero");
-const second = document.querySelector("#segundo-numero");
-const form = document.querySelector("#sumar-form");
+const ingreso = document.querySelector("#fecha-ingreso");
+const salida = document.querySelector("#fecha-salida");
+const form = document.querySelector("#TarifaForm");
 const div = document.querySelector("#resultado-div");
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
-
-  const firstNumber = Number.parseInt(first.value);
-  const secondNumber = Number.parseInt(second.value);
-
-  div.innerHTML = "<p>" + sumar(firstNumber, secondNumber) + "</p>";
+  const fechaIngreso = ingreso.value.replace("T", " ");
+  const fechaSalida = salida.value.replace("T", " ");
+  const tarifa = new Tarifa();
+  try {
+    const resultado = tarifa.calcularHoras(fechaIngreso, fechaSalida);
+    div.innerHTML = `<p>Tarifa: $${resultado}</p>`;
+  } catch (e) {
+    div.innerHTML = `<p>Error: ${e.message}</p>`;
+  }
 });
