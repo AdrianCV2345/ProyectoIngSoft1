@@ -513,17 +513,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "0222a410c606247253c2bfb73a1326b46c25d249",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T06:58:04.000Z",
       "message": "feat: Se completo el mostrar en el presenter",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/0222a410c606247253c2bfb73a1326b46c25d249"
     },
     "stats": {
       "total": 35,
       "additions": 18,
       "deletions": 17,
+      "date": "2025-09-11"
+    },
+    "coverage": 97.56,
+    "test_count": 25,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T07:03:00.000Z",
+      "message": "fix: problemas en el presenter",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 19,
+      "additions": 1,
+      "deletions": 18,
       "date": "2025-09-11"
     },
     "coverage": 97.56,
