@@ -266,12 +266,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "a079c04e5b4388129f7d8dbc70c9e8815dcc0931",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T01:24:10.000Z",
       "message": "refactori: Se cambio la funcionalidad de calcular horas para que pueda calcular horas diurnas y nocturnas, feat: Se agrego la funcionalidad de calcular horas diurnas y nocturnas a la vez.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/a079c04e5b4388129f7d8dbc70c9e8815dcc0931"
     },
     "stats": {
       "total": 154,
@@ -281,6 +281,25 @@
     },
     "coverage": 95.65,
     "test_count": 14,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T01:40:42.000Z",
+      "message": "test: Se probo la funcionalidad de calcular precio entre dias",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 21,
+      "additions": 16,
+      "deletions": 5,
+      "date": "2025-09-11"
+    },
+    "coverage": 95.65,
+    "test_count": 16,
     "failed_tests": 0,
     "conclusion": "success"
   }

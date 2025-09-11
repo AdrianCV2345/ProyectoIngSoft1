@@ -92,12 +92,24 @@ describe('Tarifa', () => {
     expect(precio).toBe(12); 
   });
 
-  test('Debería calcular la tarifa correctamente para 1 hora exacta', () => {
+  it('Debería calcular la tarifa correctamente para 1 hora exacta', () => {
     const fechaIngreso = '2025-09-01T10:00:00'; 
     const fechaSalida = '2025-09-01T11:00:00';  
-
     const precio = tarifa.calcularHoras(fechaIngreso, fechaSalida);
-
     expect(precio).toBe(10); 
+  });
+
+    it('Debe calcular la tarifa correctamente cuando la hora de ingreso y salida son el mismo día', () => {
+    const fechaIngreso = '2025-09-10 22:00';
+    const fechaSalida = '2025-09-10 23:59';
+    const total = tarifa.calcularHoras(fechaIngreso, fechaSalida);
+    expect(total).toBe(12);  
+  });
+
+  it('Debe manejar la fecha de salida posterior correctamente', () => {
+    const fechaIngreso = '2025-09-10 22:00';
+    const fechaSalida = '2025-09-11 02:00';
+    const total = tarifa.calcularHoras(fechaIngreso, fechaSalida);
+    expect(total).toBe(24);  
   });
 });
