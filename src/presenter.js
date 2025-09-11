@@ -8,12 +8,24 @@ const ticketBtn = document.querySelector("#TicketPerdido-button");
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
-  const fechaIngreso = ingreso.value.replace("T", " ");
-  const fechaSalida = salida.value.replace("T", " ");
+
+  const fechaIngreso = new Date(ingreso.value);
+  const fechaSalida = new Date(salida.value);
+  if (isNaN(fechaIngreso.getTime()) || isNaN(fechaSalida.getTime())) {
+    div.innerHTML = "<p>Error: Fechas inválidas</p>";
+    return;
+  }
+
   const tarifa = new Tarifa();
+
   try {
     const resultado = tarifa.calcularHoras(fechaIngreso, fechaSalida);
-    div.innerHTML = `<p>Tarifa: $${Number(resultado).toFixed(2)}</p>`;
+
+    if (typeof resultado === 'number') {
+      div.innerHTML = `<p>Tarifa total: Bs. ${resultado.toFixed(2)}</p>`;
+    } else {
+      div.innerHTML = `<p>Error: ${resultado}</p>`;  
+    }
   } catch (e) {
     div.innerHTML = `<p>Error: ${e.message}</p>`;
   }
@@ -21,5 +33,5 @@ form.addEventListener("submit", (event) => {
 
 ticketBtn.addEventListener("click", () => {
   const tarifa = new Tarifa();
-  div.innerHTML = `<p>Tarifa por ticket perdido: $${tarifa.ticketPerdido()}</p>`;
+  div.innerHTML = `<p>Tarifa por ticket perdido: Bs. ${tarifa.ticketPerdido()}</p>`;
 });
