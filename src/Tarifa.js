@@ -1,24 +1,25 @@
 class Tarifa {
-    calcularHoras(fechaIngreso, fechaSalida) {
-    const inicio = new Date(fechaIngreso.replace(" ", "T"));
-    const fin = new Date(fechaSalida.replace(" ", "T"));
-
-    if (isNaN(inicio) || isNaN(fin)) {
-      throw new Error("Formato inválido. Usa 'YYYY-MM-DD HH:mm'");
+  calcularHoras(fechaIngreso, fechaSalida) {
+    const inicio = new Date(fechaIngreso);
+    const fin = new Date(fechaSalida);
+    if (fin <= inicio) {
+      fin.setDate(fin.getDate() + 1); 
     }
-
-    const horaI = inicio.getHours(); 
-    const minutoI = inicio.getMinutes(); 
-    const horaS = fin.getHours(); 
-    const minutoS = fin.getMinutes(); 
-
-    let diffMs = fin - inicio;
-    if (diffMs < 0) {
-      throw new Error("La fecha de salida no puede ser antes que la de ingreso");
+    let minutosDiurnos = 0;
+    let minutosNocturnos = 0;
+    for (let t = new Date(inicio); t < fin; t.setMinutes(t.getMinutes() + 1)) {
+      const hora = t.getHours();  
+      const minuto = t.getMinutes();  
+      if (this.esHorarioNocturno(t)) {
+        minutosNocturnos++;
+      } else {
+        minutosDiurnos++;
+      }
     }
-
-    let minutos = diffMs / (1000 * 60);
-    return Math.ceil(minutos / 60); 
+    const horasDiurnas = Math.ceil(minutosDiurnos / 60);
+    const horasNocturnas = Math.ceil(minutosNocturnos / 60);
+    const precio = this.calcularTarifaBaseDiurna(horasDiurnas) + this.calcularTarifaNocturna(horasNocturnas);
+    return parseFloat(precio.toFixed(2));  
   }
 
   calcularTarifaBaseDiurna(horas) {
@@ -27,7 +28,7 @@ class Tarifa {
   }
 
   esHorarioNocturno(fecha) {
-    const h = fecha.getHours();
+    const h = fecha.getHours(); 
     return (h >= 22 || h < 6); 
   }
 
@@ -35,9 +36,6 @@ class Tarifa {
     const tarifaPorHoraNocturna = 6;
     return Math.round(horas * tarifaPorHoraNocturna * 100) / 100;
   }
-   
-  
-  
-
 }
+
 export default Tarifa;
