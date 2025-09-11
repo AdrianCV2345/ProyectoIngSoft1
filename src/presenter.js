@@ -13,7 +13,7 @@ form.addEventListener("submit", (event) => {
   const tarifa = new Tarifa();
   try {
     const resultado = tarifa.calcularHoras(fechaIngreso, fechaSalida);
-    div.innerHTML = `<p>Tarifa: $${resultado}</p>`;
+    div.innerHTML = `<p>Tarifa: $${Number(resultado).toFixed(2)}</p>`;
   } catch (e) {
     div.innerHTML = `<p>Error: ${e.message}</p>`;
   }
@@ -21,5 +21,5 @@ form.addEventListener("submit", (event) => {
 
 ticketBtn.addEventListener("click", () => {
   const tarifa = new Tarifa();
-  div.innerHTML = `<p>Tarifa por ticket perdido: $${tarifa.ticketPerdido()}</p>`;
+  div.innerHTML = `<p>Tarifa por ticket perdido: $${tarifa.ticketPerdido().toFixed(2)}</p>`;
 });

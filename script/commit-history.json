@@ -456,12 +456,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "1246fc3c891663bd0fa57d8b42c5ff2589a897cf",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T04:54:43.000Z",
       "message": "feat: Ticket perdido se mostro en pantalla.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/1246fc3c891663bd0fa57d8b42c5ff2589a897cf"
     },
     "stats": {
       "total": 8,
@@ -470,6 +470,25 @@
       "date": "2025-09-11"
     },
     "coverage": 97.14,
+    "test_count": 25,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T05:28:00.000Z",
+      "message": "refactori: Se estructuro de mejor manera calcular horas.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 53,
+      "additions": 33,
+      "deletions": 20,
+      "date": "2025-09-11"
+    },
+    "coverage": 97.56,
     "test_count": 25,
     "failed_tests": 0,
     "conclusion": "success"
