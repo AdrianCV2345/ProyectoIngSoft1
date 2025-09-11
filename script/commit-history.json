@@ -551,17 +551,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "5a55150179da465a319c4a35b0afe675c330977a",
     "author": "Adrian Claros",
     "commit": {
       "date": "2025-09-11T07:08:25.000Z",
       "message": "fix: arreglos en el presenter.",
-      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/5a55150179da465a319c4a35b0afe675c330977a"
     },
     "stats": {
       "total": 20,
       "additions": 16,
       "deletions": 4,
+      "date": "2025-09-11"
+    },
+    "coverage": 97.56,
+    "test_count": 25,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Adrian Claros",
+    "commit": {
+      "date": "2025-09-11T07:12:09.000Z",
+      "message": "feat: Validacion de fechas.",
+      "url": "https://github.com/AdrianCV2345/ProyectoIngSoft1/commit/HEAD"
+    },
+    "stats": {
+      "total": 5,
+      "additions": 4,
+      "deletions": 1,
       "date": "2025-09-11"
     },
     "coverage": 97.56,

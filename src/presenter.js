@@ -15,7 +15,10 @@ form.addEventListener("submit", (event) => {
     div.innerHTML = "<p>Error: Fechas inválidas</p>";
     return;
   }
-
+  if(fechaIngreso.getTime() > fechaSalida.getTime()) {
+    div.innerHTML = "<p>Error: La fecha de ingreso debe ser anterior a la de salida</p>";
+    return;
+  }
   const tarifa = new Tarifa();
 
   try {
